@@ -143,7 +143,7 @@
     "hito2_est": "Entregado en 2026",
     "hito2_h3": "Marlaca II · Selong Belanak",
     "hito2_p": "Tres villas de dos plantas, ya en alquiler.",
-    "aria_obra_m3": "Obra de Marlaca III en septiembre de 2026",
+    "aria_obra_m3": "Vista aérea de las villas de Marlaca III y IV en obra, noviembre de 2026",
     "hito3_chip_video": "Obra real",
     "hito3_est": "Entrega en diciembre de 2026",
     "hito3_h3": "Marlaca III · Boutique",
@@ -155,8 +155,8 @@
     "hito4_p": "Veinte villas. Entrega desde marzo de 2027.",
     "alt_vista": "Paisaje del sur de Lombok",
     "hito5_est": "A la venta",
-    "hito5_h3": "Marlaca V",
-    "hito5_p": "Seis villas en Selong Belanak, desde 700.000 €. Quedan 5."
+    "hito5_h3": "NAEVA by Marlaca",
+    "hito5_p": "Seis villas en Selong Belanak, desde 700.000 €. Quedan 4."
   },
   "caso": {
     "alt_m1_salon": "Salón abierto a la piscina en una villa de Marlaca en operación",
@@ -307,12 +307,12 @@
     "h2": "Las villas existen. Y la obra, también.",
     "entradilla": "Si estás en Lombok, te enseñamos las villas en operación y las obras de Marlaca III y IV. Si no, lo hacemos por videollamada, en directo desde la isla.",
     "boton": "Organizar una visita",
-    "aria_obra_m3": "Obra de Marlaca III en septiembre de 2026",
-    "foto1_chip_video": "Marlaca III",
-    "aria_obra_m4_a": "Muros de las villas de Marlaca IV en obra, septiembre de 2026",
-    "foto2_chip_video": "Marlaca IV",
-    "aria_obra_m4_b": "Estructuras de Marlaca IV en obra con el valle de fondo, septiembre de 2026",
-    "foto3_chip_video": "Marlaca IV",
+    "aria_obra_m3": "Vista aérea de las villas de Marlaca III y IV en obra, noviembre de 2026",
+    "foto1_chip_video": "Marlaca III y IV",
+    "aria_obra_m4_a": "Vista aérea de las villas de Marlaca III y IV en obra, noviembre de 2026",
+    "foto2_chip_video": "Marlaca III y IV",
+    "aria_obra_m4_b": "Vista aérea de las villas de Marlaca III y IV en obra, noviembre de 2026",
+    "foto3_chip_video": "Marlaca III y IV",
     "alt_equipo": "Miembro del equipo de Marlaca con uniforme sirviendo un desayuno",
     "nota": "Vídeos de las obras de Marlaca III y Marlaca IV (septiembre de 2026) y foto del equipo."
   },

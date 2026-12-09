@@ -143,7 +143,7 @@
     "hito2_est": "Consegnato nel 2026",
     "hito2_h3": "Marlaca II · Selong Belanak",
     "hito2_p": "Tre ville a due piani, già in affitto.",
-    "aria_obra_m3": "Cantiere di Marlaca III a settembre 2026",
+    "aria_obra_m3": "Vista aerea delle ville di Marlaca III e IV in cantiere, novembre 2026",
     "hito3_chip_video": "Cantiere reale",
     "hito3_est": "Consegna a dicembre 2026",
     "hito3_h3": "Marlaca III · Boutique",
@@ -155,8 +155,8 @@
     "hito4_p": "Venti ville. Consegna da marzo 2027.",
     "alt_vista": "Paesaggio del sud di Lombok",
     "hito5_est": "In vendita",
-    "hito5_h3": "Marlaca V",
-    "hito5_p": "Sei ville a Selong Belanak, da 700.000 €. Ne restano 5."
+    "hito5_h3": "NAEVA by Marlaca",
+    "hito5_p": "Sei ville a Selong Belanak, da 700.000 €. Ne restano 4."
   },
   "caso": {
     "alt_m1_salon": "Soggiorno aperto sulla piscina in una villa Marlaca operativa",
@@ -307,12 +307,12 @@
     "h2": "Le ville esistono. E anche il cantiere.",
     "entradilla": "Se sei a Lombok, ti mostriamo le ville operative e i cantieri di Marlaca III e IV. Altrimenti lo facciamo in videochiamata, in diretta dall'isola.",
     "boton": "Organizza una visita",
-    "aria_obra_m3": "Cantiere di Marlaca III a settembre 2026",
-    "foto1_chip_video": "Marlaca III",
-    "aria_obra_m4_a": "Muri delle ville di Marlaca IV in costruzione, settembre 2026",
-    "foto2_chip_video": "Marlaca IV",
-    "aria_obra_m4_b": "Strutture di Marlaca IV in costruzione con la valle sullo sfondo, settembre 2026",
-    "foto3_chip_video": "Marlaca IV",
+    "aria_obra_m3": "Vista aerea delle ville di Marlaca III e IV in cantiere, novembre 2026",
+    "foto1_chip_video": "Marlaca III e IV",
+    "aria_obra_m4_a": "Vista aerea delle ville di Marlaca III e IV in cantiere, novembre 2026",
+    "foto2_chip_video": "Marlaca III e IV",
+    "aria_obra_m4_b": "Vista aerea delle ville di Marlaca III e IV in cantiere, novembre 2026",
+    "foto3_chip_video": "Marlaca III e IV",
     "alt_equipo": "Membro del team di Marlaca in uniforme che serve una colazione",
     "nota": "Video dei cantieri di Marlaca III e Marlaca IV (settembre 2026) e foto del team."
   },
