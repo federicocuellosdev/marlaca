@@ -424,9 +424,9 @@ p{margin:0}
 @media (max-width:520px){.razones{grid-template-columns:1fr}}
 
 /* ---------- Visita / obra ---------- */
-.obra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
+.obra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
 .obra .foto{aspect-ratio:9/14}
-@media (max-width:760px){.obra{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.obra{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 .visita{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:40px}
 @media (max-width:860px){.visita{grid-template-columns:1fr;gap:24px}}
 
@@ -674,7 +674,7 @@ html.bloq .wa{opacity:0;visibility:hidden;pointer-events:none}
       </div>
       <div class="hito">
         <span class="romano">V</span>
-        <div class="foto"><picture><source type="image/avif" srcset="{{base}}img/opt/vista-640.avif 640w, {{base}}img/opt/vista-1280.avif 1280w, {{base}}img/opt/vista-1400.avif 1400w" sizes="(max-width:768px) 340px, 280px"><source type="image/webp" srcset="{{base}}img/opt/vista-640.webp 640w, {{base}}img/opt/vista-1280.webp 1280w, {{base}}img/opt/vista-1400.webp 1400w" sizes="(max-width:768px) 340px, 280px"><img src="{{base}}img/vista.jpg" width="1400" height="872" alt="{{trayectoria.alt_vista}}" loading="lazy" decoding="async"></picture></div>
+        <div class="foto"><picture><source type="image/avif" srcset="{{base}}img/opt/vista-640.avif 640w, {{base}}img/opt/vista-1200.avif 1200w" sizes="(max-width:768px) 340px, 280px"><source type="image/webp" srcset="{{base}}img/opt/vista-640.webp 640w, {{base}}img/opt/vista-1200.webp 1200w" sizes="(max-width:768px) 340px, 280px"><img src="{{base}}img/vista.jpg" width="1200" height="679" alt="{{trayectoria.alt_vista}}" loading="lazy" decoding="async"></picture></div>
         <span class="est">{{trayectoria.hito5_est}}</span>
         <h3><img class="logo-naeva" src="{{base}}img/naeva-by-marlaca-ivory.svg" width="126" height="44" alt="{{trayectoria.hito5_h3}}" loading="lazy" decoding="async"></h3>
         <p>{{trayectoria.hito5_p}}</p>
@@ -881,7 +881,6 @@ html.bloq .wa{opacity:0;visibility:hidden;pointer-events:none}
       <div class="foto"><video class="clip" muted loop playsinline preload="none" poster="{{base}}img/opt/obra-nov-2-poster-478.webp" aria-label="{{visita.aria_obra_m3}}"><source src="{{base}}video/opt/obra-nov-2.mp4" type="video/mp4"></video><span class="chip-video">{{visita.foto1_chip_video}}</span></div>
       <div class="foto"><video class="clip" muted loop playsinline preload="none" poster="{{base}}img/opt/obra-nov-3-poster-478.webp" aria-label="{{visita.aria_obra_m4_a}}"><source src="{{base}}video/opt/obra-nov-3.mp4" type="video/mp4"></video><span class="chip-video">{{visita.foto2_chip_video}}</span></div>
       <div class="foto"><video class="clip" muted loop playsinline preload="none" poster="{{base}}img/opt/obra-nov-4-poster-478.webp" aria-label="{{visita.aria_obra_m4_b}}"><source src="{{base}}video/opt/obra-nov-4.mp4" type="video/mp4"></video><span class="chip-video">{{visita.foto3_chip_video}}</span></div>
-      <div class="foto"><picture><source type="image/avif" srcset="{{base}}img/opt/equipo-640.avif 640w, {{base}}img/opt/equipo-1201.avif 1201w" sizes="(max-width:768px) 340px, 460px"><source type="image/webp" srcset="{{base}}img/opt/equipo-640.webp 640w, {{base}}img/opt/equipo-1201.webp 1201w" sizes="(max-width:768px) 340px, 460px"><img src="{{base}}img/equipo.jpg" width="1201" height="1800" alt="{{visita.alt_equipo}}" loading="lazy" decoding="async"></picture></div>
           </div>
     <p class="nota">{{visita.nota}}</p>
   </div>
