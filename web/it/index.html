@@ -412,10 +412,9 @@ p{margin:0}
 .legal{background:var(--noche);color:var(--hueso);border-radius:var(--r);padding:clamp(26px,4vw,44px);display:grid;gap:18px;align-content:start}
 .legal p{color:var(--gris-osc)}
 .legal dl{margin:6px 0 0;display:grid;gap:0}
-.legal dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--linea-osc)}
-.legal dt{color:var(--oro);font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
-.legal dd{margin:0;font-size:15px}
-@media (max-width:520px){.legal dl div{grid-template-columns:1fr;gap:4px}}
+.legal dl div{display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 0;border-top:1px solid var(--linea-osc)}
+.legal dt{color:var(--oro);font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px;flex:0 0 180px}
+.legal dd{margin:0;font-size:15px;flex:1 1 220px;min-width:0}
 
 /* ---------- Lombok ---------- */
 .lombok{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
@@ -562,7 +561,7 @@ html.bloq .wa{opacity:0;visibility:hidden;pointer-events:none}
   <div class="envoltura">
     <div class="prueba"><b class="cifra">11</b><span>anni vissuti e costruiti a Lombok</span></div>
     <div class="prueba"><b class="cifra">76,9%</b><span>tasso di occupazione medio delle ville operative</span></div>
-    <div class="prueba"><b class="cifra">9,3</b><span>su Booking · 156 recensioni · 4,8 su Tripadvisor</span></div>
+    <div class="prueba"><b class="cifra">9,3</b><span>su Booking · 165 recensioni · 4,8 su Tripadvisor</span></div>
     <div class="prueba"><b class="cifra">7/7</b><span>ville di Marlaca III vendute</span></div>
   </div>
 </section>
@@ -685,7 +684,7 @@ html.bloq .wa{opacity:0;visibility:hidden;pointer-events:none}
         <span class="romano">III</span>
         <div class="foto"><video class="clip" muted loop playsinline preload="none" poster="../img/opt/obra-nov-1-poster-478.webp" aria-label="Vista aerea delle ville di Marlaca III e IV in cantiere, novembre 2026"><source src="../video/opt/obra-nov-1.mp4" type="video/mp4"></video><span class="chip-video">Cantiere reale</span></div>
         <span class="est">Consegna a dicembre 2026</span>
-        <h3>Marlaca III · Boutique</h3>
+        <h3>Marlaca III · Kuta</h3>
         <p>7 ville con piscina e zona benessere condivisa con Marlaca IV. Tutte vendute.</p>
       </div>
       <div class="hito venta">
