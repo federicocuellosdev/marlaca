@@ -470,6 +470,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer a{text-decoration:none}
 footer a:hover{color:var(--oro)}
 .pie-dir{margin:12px 0 0;max-width:34ch;font-size:13px;line-height:1.55}
+.pie-dir a{border-bottom:1px dotted currentColor}
 .alquiler{display:inline-flex;margin-top:18px;gap:8px;align-items:center;color:var(--hueso);border-bottom:1px solid var(--oro);padding-bottom:2px}
 .descargo{border-top:1px solid var(--linea-osc);padding-block:22px 34px;font-size:12px;line-height:1.6;display:grid;gap:10px}
 .wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,calc(env(safe-area-inset-bottom,0px) + 12px));z-index:45;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 10px 28px -6px rgba(0,0,0,.45);transition:transform .35s var(--ease),opacity .3s,visibility .3s}
@@ -942,7 +943,7 @@ html.bloq .wa{opacity:0;visibility:hidden;pointer-events:none}
     <div>
       <a class="marca" href="#inicio" style="color:var(--hueso)"><picture><source type="image/avif" srcset="{{base}}img/opt/palmas-oro-640.avif 640w, {{base}}img/opt/palmas-oro-714.avif 714w" sizes="114px"><source type="image/webp" srcset="{{base}}img/opt/palmas-oro-640.webp 640w, {{base}}img/opt/palmas-oro-714.webp 714w" sizes="114px"><img src="{{base}}img/palmas-oro.png" width="114" height="64" alt="" loading="lazy" decoding="async"></picture><span class="marca-texto"><b>MARLACA</b><span>Real Estate</span></span></a>
       <p style="margin-top:18px;max-width:34ch">{{pie.descripcion}}</p>
-      <p class="pie-dir">{{pie.direccion}}</p>
+      <p class="pie-dir"><a href="https://maps.app.goo.gl/Uq8AVxH25oLgWXdn8" target="_blank" rel="noopener">{{pie.direccion}}</a></p>
       <a class="alquiler" href="https://marlacavillaslombok.com" target="_blank" rel="noopener">{{pie.alquiler}}</a>
     </div>
     <div><h4>{{pie.col1_titulo}}</h4><ul><li><a href="#villas">{{pie.col1_li1}}</a></li><li><a href="#numeros">{{pie.col1_li2}}</a></li><li><a href="#compra">{{pie.col1_li3}}</a></li><li><a href="#preguntas">{{pie.col1_li4}}</a></li></ul></div>
